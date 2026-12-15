@@ -1,0 +1,5 @@
+{
+  "description": "Fix 041$a: multiple corruptions, repeated application (real record 000004800: eng,eng,ger,swe)",
+  "fix": true,
+  "only": false
+}

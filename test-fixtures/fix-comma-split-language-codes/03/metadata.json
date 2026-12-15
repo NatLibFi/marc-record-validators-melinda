@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: pattern 1, comma + space + 1 letter ($$a, p$$aol => $$apol)",
+  "fix": false,
+  "only": false
+}

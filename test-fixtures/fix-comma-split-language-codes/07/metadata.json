@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: trailing comma cleanup (record 000014208: $$afin$$a,sw$$ae,)",
+  "fix": false,
+  "only": false
+}

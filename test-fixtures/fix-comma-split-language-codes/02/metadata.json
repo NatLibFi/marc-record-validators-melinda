@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: pattern 1 ($$a,en$$ag => $$aeng)",
+  "fix": false,
+  "only": false
+}

@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$b: pattern 1 in subfield b ($$b,ge$$br => $$bger)",
+  "fix": false,
+  "only": false
+}

@@ -18,6 +18,7 @@ import FieldExclusion from './field-exclusion.js';
 import FieldStructure from './field-structure.js';
 import FieldsPresent from './fields-present.js';
 import Fix33X from './fix-33X.js';
+import FixCommaSplitLanguageCodes from './fix-comma-split-language-codes.js';
 import FixCountryCodes from './fix-country-codes.js';
 import FixLanguageCodes from './fix-language-codes.js';
 import FixRelatorTerms from './fixRelatorTerms.js';
@@ -104,6 +105,7 @@ export {
   FieldsPresent,
   FieldStructure,
   Fix33X,
+  FixCommaSplitLanguageCodes,
   FixCountryCodes,
   FixLanguageCodes,
   FixRelatorTerms,
