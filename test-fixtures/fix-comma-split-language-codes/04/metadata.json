@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: pattern 2, trailing letter+comma (g,$$aer => $$ager)",
+  "fix": false,
+  "only": false
+}

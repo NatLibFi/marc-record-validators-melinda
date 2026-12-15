@@ -1,0 +1,5 @@
+{
+  "description": "Fix 041$a: pattern 1 ($$aeng$$a,fr$$ae => $$aeng$$afre)",
+  "fix": true,
+  "only": false
+}

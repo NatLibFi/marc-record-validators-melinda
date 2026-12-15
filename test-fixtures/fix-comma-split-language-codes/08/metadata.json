@@ -1,0 +1,5 @@
+{
+  "description": "Validate: clean 041 field, nothing to do",
+  "fix": false,
+  "only": false
+}

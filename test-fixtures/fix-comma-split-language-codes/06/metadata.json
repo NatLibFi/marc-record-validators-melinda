@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: multiple corruptions, repeated application (root cause example: 'fin,swe,eng')",
+  "fix": false,
+  "only": false
+}

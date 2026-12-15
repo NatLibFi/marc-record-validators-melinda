@@ -1,0 +1,5 @@
+{
+  "description": "Validate 041$a: pattern 1, comma right after subfield sign (real example: $$aeng$$a,fr$$ae => $$aeng$$afre)",
+  "fix": false,
+  "only": false
+}
